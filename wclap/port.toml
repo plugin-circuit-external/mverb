@@ -1,0 +1,19 @@
+title = "MVerb"
+description = "Studio quality reverb after Dattorro's figure-of-eight structure"
+authors = ["Martin Eastwood", "Filipe Coelho"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/DISTRHO/MVerb"
+version = "1.0.0" # of the sources: the only tag is 0.9, a pre-release of 2015
+
+[upstream]
+repository = "https://github.com/DISTRHO/MVerb"
+commit = "5ae9f571642822bbc6b9d2e113e3fb0aada36f93"
+changes = "Built for WebAssembly, with the editor as a separate web module."
+
+# Compiled into DPF's Resources.cpp, draws the numbers under the knobs
+[[component]]
+name = "DejaVu Sans"
+kind = "font"
+license = "Bitstream-Vera AND LicenseRef-Public-Domain"
+url = "https://dejavu-fonts.github.io"
+notice = ["dpf/dgl/src/resources/LICENSE-DejaVuSans.ttf.txt"]
