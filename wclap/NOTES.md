@@ -33,9 +33,6 @@ As in the original:
 - Shift and click sets Size to 100 % and Gain to 75 %, while the plugin's own defaults are 75 % and 100 %.
 - At 200 % scaling the knobs need twice the distance.
 
-On a Mac, in Chromium and WebKit: a Ctrl drag ends at the editor's edge, because Ctrl and click is the context menu there. Dragging
-without Ctrl goes on outside.
-
 Not tested: the page in a native host, touch.
 
 ## What was changed
