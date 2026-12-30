@@ -8,7 +8,7 @@ version = "1.0.0" # of the sources: the only tag is 0.9, a pre-release of 2015
 [upstream]
 repository = "https://github.com/DISTRHO/MVerb"
 commit = "5ae9f571642822bbc6b9d2e113e3fb0aada36f93"
-changes = "Built for WebAssembly, with the editor as a separate web module."
+changes = "Built for WebAssembly, with the editor as a separate web module. Knobs turn as far on HiDPI screens as on others."
 
 # Compiled into DPF's Resources.cpp, draws the numbers under the knobs
 [[component]]

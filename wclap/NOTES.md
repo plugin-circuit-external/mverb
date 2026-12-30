@@ -13,7 +13,7 @@ Tried by script in the kit's test page, in Chromium, WebKit and Firefox: all nin
 by Shift and click (default), saving and loading the state with the editor open and after reopening. With the audio stopped by the
 host: dragging a knob, saving, loading, reopening the editor.
 
-The same drags give the same values as in the original's editor, run natively on a Mac. At 100 % the pictures are identical to the pixel
+The same drags give the same values as in the original's editor, run natively on a Mac at 100 % scaling. At 100 % the pictures are identical to the pixel
 to the ones the original draws there, in all three browsers. At 200 % they differ only by fine shades, and the original draws a dark line
 around the background that isn't here.
 
@@ -31,10 +31,10 @@ As in the original:
 
 - Moving Size clears the delay lines, so the reverb stops for a moment.
 - Shift and click sets Size to 100 % and Gain to 75 %, while the plugin's own defaults are 75 % and 100 %.
-- At 200 % scaling the knobs need twice the distance.
 
 Not tested: the page in a native host, touch.
 
 ## What was changed
 
-Nothing in the original's sources. New are this folder, the workflow, and a line in the README. The original's workflow is gone.
+Nothing in the original's sources. A drag turns the knobs as far at 200 % scaling as at 100 %; in the original they need twice the distance
+there, because DPF divides the mouse position by the scale factor twice (changed in the kit's copy of DPF). New are this folder, the workflow, and a line in the README. The original's workflow is gone.
